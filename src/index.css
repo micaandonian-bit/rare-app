@@ -1,0 +1,75 @@
+:root {
+  --color-bg-outer: #e7e2dc;
+  --color-bg-phone: #f4f2ef;
+  --color-surface: #fff;
+  --color-text: #2c2926;
+  --color-text-soft: #463f39;
+  --color-muted: #a1948a;
+  --color-muted-2: #b3a89e;
+  --color-accent: #c06842;
+  --color-accent-dark: #9c4e2c;
+  --color-tag-bg: #ece3da;
+  --color-tag-text: #7d6a58;
+  --color-hairline: rgba(44, 41, 38, 0.06);
+  --color-border-soft: #d3c6ba;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Poppins', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg-outer);
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: var(--color-text);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 0;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--color-accent-dark);
+}
+
+input,
+textarea,
+button {
+  font-family: var(--font-body);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-muted-2);
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.scr {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scr::-webkit-scrollbar {
+  display: none;
+}
